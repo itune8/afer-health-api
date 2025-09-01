@@ -8,6 +8,8 @@ A Node.js and TypeScript application with MongoDB integration, configured for bo
 - MongoDB integration with Mongoose
 - Environment-based configuration
 - Express API with middleware setup
+- JWT authentication
+- API versioning (v1 and v2)
 - Development and production environment support
 - Multiple API versions (v1 and v2)
 - Authentication with JWT (access and refresh tokens)
